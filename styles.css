@@ -1,0 +1,73 @@
+@import url('https://fonts.googleapis.com/css2?family=BBH+Sans+Bogle&family=Bebas+Neue&family=Oswald:wght@200..700&family=Smooch+Sans:wght@100..900&display=swap');
+
+body {
+    background-color: black;
+    color: white;
+    background: url('/images/hermosas-constelaciones-y-planeta.jpg') no-repeat center center fixed;
+    background-size: cover;
+    font-family: "Oswald", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: weight;
+    font-style: normal;
+}
+#main-container {
+    padding: 7%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 70vh;
+    flex-direction: column;
+}
+#rickMorty {
+    width: 500px;
+    height: auto;
+    margin-bottom: 20px;
+}
+@keyframes spin {
+    from {transform: rotate(0deg);}
+    to {transform: rotate(360deg);}
+}
+#portal {
+    width: 200px;
+    height: auto;
+    margin-top: 20px;
+    animation: spin 4s linear infinite;
+    
+}
+#boton-portal {
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+.product-card{
+    background: linear-gradient(to bottom, #2d586b, #000000);
+    padding: 40px;
+    border-radius: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.personajes1 {
+    display: flex;
+    padding: 30px;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+}
+.product-card {
+    box-shadow: #000000 0px 4px 15px;
+    text-align: center;
+}
+#rickMorty2 {
+    width: 150px;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+footer {
+    text-align: center;
+    padding: 10px;
+    margin-top: auto;
+}
